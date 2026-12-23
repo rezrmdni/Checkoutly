@@ -25,7 +25,7 @@ A modern, lightweight **Point of Sale (POS)** web application built with **Larav
 
 | Login Page | Dashboard | POS Cashier |
 | :---: | :---: | :---: |
-| ![Login](docs/screenshots/login.png) | ![Dashboard](docs/screenshots/dashboard.png) | ![POS](docs/screenshots/pos.png) |
+| ![Login](docs/screenshot/login.png) | ![Dashboard](docs/screenshot/dashboard.png) | ![POS](docs/screenshot/pos.png) |
 
 
 ---
