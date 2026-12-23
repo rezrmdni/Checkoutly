@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\ProfileController;
+use App\Http\Controllers\Admin\CategoryController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -19,6 +20,7 @@ Route::middleware('auth')->group(function () {
     // Area khusus Admin
     Route::middleware('role:admin')->prefix('admin')->name('admin.')->group(function () {
         Route::get('/test', fn () => 'Halaman khusus Admin')->name('test');
+        Route::resource('categories', CategoryController::class)->except(['show']);
         // Nanti CRUD kategori, produk, laporan, dan user masuk di sini
     });
 
