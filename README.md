@@ -125,9 +125,9 @@ checkoutly/
 ## 🗺️ Roadmap
 
 - [x] Laravel, PostgreSQL & Docker environment setup
-- [ ] Database schema & migrations
-- [ ] User authentication & role management (Admin / Cashier)
-- [ ] Product & category CRUD
+- [x] Database schema & migrations
+- [x] User authentication & role management (Admin / Cashier)
+- [x] Product & category CRUD
 - [ ] POS checkout & receipt printing
 - [ ] Export sales report to PDF/Excel
 
